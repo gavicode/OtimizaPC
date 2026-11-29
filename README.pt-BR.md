@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="OtimizaPC · Verde Terminal cover" width="100%" />
+</p>
+
 [🇺🇸 English](README.md) | **🇧🇷 Português**
 
 # ⚡ OtimizaPC: limpeza segura do Windows
