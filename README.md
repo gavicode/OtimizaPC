@@ -6,7 +6,7 @@
 
 # ⚡ OtimizaPC
 
-[![Windows Build](https://github.com/gavicoding/OtimizaPC/actions/workflows/build.yml/badge.svg)](https://github.com/gavicoding/OtimizaPC/actions/workflows/build.yml)
+[![Windows Build](https://github.com/gavicode/OtimizaPC/actions/workflows/build.yml/badge.svg)](https://github.com/gavicode/OtimizaPC/actions/workflows/build.yml)
 [![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![WPF](https://img.shields.io/badge/UI-WPF%20(MVVM)-0078D4.svg)](https://learn.microsoft.com/dotnet/desktop/wpf/)
 [![C#](https://img.shields.io/badge/Language-C%23-239120.svg)](https://learn.microsoft.com/dotnet/csharp/)
